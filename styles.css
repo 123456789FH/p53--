@@ -1,0 +1,361 @@
+:root{
+  --bg:#eef6f7;
+  --card:#ffffff;
+  --text:#0f172a;
+  --muted:#4b5563;
+
+  --teal:#157a84;
+  --teal2:#0f6a73;
+
+  --mint:#e7f6e7;
+  --mintBorder:#bfe4bf;
+
+  --centralBg:#ffe7c7;
+  --centralBorder:#f2b069;
+  --centralBadge:#ff5a5a;
+
+  --shadow: 0 16px 32px rgba(2,6,23,.10);
+  --radius:22px;
+}
+
+*{ box-sizing:border-box; }
+html,body{ height:100%; }
+body{
+  margin:0;
+  font-family:"Tajawal", system-ui, -apple-system, Segoe UI, Arial, sans-serif;
+  background: radial-gradient(1200px 600px at 70% 0%, rgba(21,122,132,.12), transparent 60%),
+              radial-gradient(900px 500px at 20% 10%, rgba(34,197,94,.10), transparent 60%),
+              var(--bg);
+  color:var(--text);
+}
+
+/* Header */
+.main-header{
+  padding:18px 0 12px;
+}
+.header-inner{
+  width:min(1150px, 92vw);
+  margin:0 auto;
+  background: linear-gradient(135deg, rgba(21,122,132,.16), rgba(21,122,132,.08));
+  border:1px solid rgba(15,23,42,.10);
+  border-radius: 26px;
+  padding: 14px 14px 10px;
+  box-shadow: var(--shadow);
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+.logo-col{
+  width:160px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+.logo{
+  width:140px;
+  height:auto;
+  background:#fff;
+  padding:10px;
+  border-radius:18px;
+  border:1px solid rgba(15,23,42,.10);
+  box-shadow: 0 12px 20px rgba(2,6,23,.08);
+}
+.logo.school{
+  width:150px;
+  padding:8px;
+}
+
+.header-text{
+  flex:1;
+  text-align:center;
+}
+.header-text .h1{
+  font-size:26px;
+  font-weight:900;
+  color:#0f172a;
+}
+.header-text .h2{
+  margin-top:6px;
+  font-size:18px;
+  font-weight:800;
+  color:#334155;
+}
+.school-pill{
+  display:inline-block;
+  margin-top:10px;
+  padding:10px 14px;
+  border-radius: 16px;
+  background: rgba(255,255,255,.7);
+  border:1px solid rgba(15,23,42,.10);
+  font-weight:900;
+  color:#0f172a;
+}
+
+.title-banner{
+  width:min(1150px, 92vw);
+  margin:16px auto 8px;
+  background: linear-gradient(135deg, var(--teal), var(--teal2));
+  color:#fff;
+  border-radius: 22px;
+  padding: 14px 16px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  box-shadow: var(--shadow);
+}
+.title-banner h1{
+  margin:0;
+  font-size:20px;
+  font-weight:900;
+  text-align:center;
+}
+
+.sub-banner{
+  width:min(1150px, 92vw);
+  margin:0 auto;
+  text-align:center;
+  font-weight:900;
+  color:#0f172a;
+  opacity:.9;
+}
+
+/* Layout */
+.container{
+  width:min(1150px, 92vw);
+  margin: 16px auto 26px;
+}
+
+.toolbar{
+  display:flex;
+  justify-content:flex-end;
+  margin: 10px 0 14px;
+}
+.btn{
+  border:0;
+  cursor:pointer;
+  background:#0f172a;
+  color:#fff;
+  padding:10px 14px;
+  border-radius: 14px;
+  font-weight:900;
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  box-shadow: 0 14px 24px rgba(2,6,23,.14);
+}
+.btn:hover{ filter:brightness(1.06); }
+.btn:active{ transform: translateY(1px); }
+
+.day-card{
+  background: rgba(255,255,255,.65);
+  border:1px solid rgba(15,23,42,.10);
+  border-radius: 26px;
+  box-shadow: var(--shadow);
+  overflow:hidden;
+  margin: 14px 0;
+}
+
+.day-top{
+  background: linear-gradient(135deg, var(--teal), var(--teal2));
+  color:#fff;
+  padding: 14px 16px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+}
+
+.countdown-box{
+  background: rgba(255,255,255,.15);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius: 16px;
+  padding: 10px 12px;
+  min-width: 220px;
+}
+.count-title{
+  font-size:12px;
+  font-weight:900;
+  opacity:.95;
+  display:flex;
+  gap:8px;
+  align-items:center;
+  margin-bottom:6px;
+}
+.countdown{
+  font-size:14px;
+  font-weight:900;
+}
+
+.day-center{
+  flex:1;
+  display:flex;
+  justify-content:center;
+}
+.day-date{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-weight:900;
+  white-space:nowrap;
+}
+.weekday{ font-size:18px; }
+.hijri{
+  font-size:18px;
+  letter-spacing: .6px;
+}
+
+.day-badge{
+  background: rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.25);
+  border-radius: 999px;
+  padding: 10px 14px;
+  font-weight:900;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+.day-badge .num{
+  width:32px;
+  height:32px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:999px;
+  background: rgba(255,193,7,.22);
+  border:1px solid rgba(255,193,7,.35);
+}
+
+/* Grades */
+.grades{
+  display:grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+  padding: 14px;
+  background: rgba(255,255,255,.65);
+}
+
+.grade{
+  background: var(--mint);
+  border: 2px solid var(--mintBorder);
+  border-radius: 18px;
+  padding: 14px 10px;
+  text-align:center;
+  box-shadow: 0 10px 18px rgba(2,6,23,.06);
+  min-height: 140px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  gap:8px;
+  position:relative;
+}
+
+.grade-title{
+  font-weight:900;
+  color:#0f172a;
+  opacity:.9;
+}
+.icon{
+  font-size:34px;
+  line-height:1;
+}
+.subject{
+  font-size:20px;
+  font-weight:900;
+}
+
+.grade.empty{
+  opacity:.65;
+  filter: grayscale(.2);
+}
+
+.grade.central{
+  background: var(--centralBg);
+  border-color: var(--centralBorder);
+}
+.grade.central .badge{
+  display:inline-block;
+  margin: 6px auto 0;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: var(--centralBadge);
+  color:#fff;
+  font-weight:900;
+  font-size:12px;
+}
+
+/* Notes */
+.notes{
+  margin-top: 16px;
+  background:#fff;
+  border:1px solid rgba(15,23,42,.10);
+  border-radius: 24px;
+  padding: 14px 16px;
+  box-shadow: var(--shadow);
+}
+.notes-head{
+  display:flex;
+  gap:10px;
+  align-items:center;
+  font-weight:900;
+  font-size:18px;
+  color:#0f172a;
+  margin-bottom:8px;
+}
+.notes ul{
+  margin:0;
+  padding:0 18px 0 0;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  color:#111827;
+  font-weight:700;
+  line-height:1.7;
+}
+
+/* Footer */
+.footer{
+  margin-top: 16px;
+}
+.footer-row{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:10px;
+}
+.footer-card{
+  background:#fff;
+  border:1px solid rgba(15,23,42,.10);
+  border-radius: 18px;
+  padding: 12px 14px;
+  box-shadow: 0 10px 18px rgba(2,6,23,.06);
+  display:flex;
+  gap:10px;
+  align-items:center;
+  font-weight:900;
+}
+.footer-card .label{ color:#334155; }
+.footer-card .value{ color:#0f172a; }
+
+/* Responsive */
+@media (max-width: 1000px){
+  .grades{ grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .logo-col{ width:120px; }
+  .logo{ width:110px; }
+  .logo.school{ width:120px; }
+}
+@media (max-width: 560px){
+  .grades{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .day-center{ order:3; width:100%; }
+  .countdown-box{ width:100%; }
+  .footer-row{ grid-template-columns: 1fr; }
+}
+
+/* Print */
+@media print{
+  .no-print{ display:none !important; }
+  body{ background:#fff; }
+  .day-card, .notes, .footer-card, .header-inner, .title-banner{ box-shadow:none !important; }
+  .day-top{ -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .grades, .grade, .title-banner{ -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
